@@ -4,7 +4,7 @@
 
 ## 👬 SWOC Mentors
 
-- Akshat Surolia    <p>[<img src="https://img.icons8.com/windows/32/000000/github-2.png" display = "inline-block">](https://github.com/AsianZeus) [<img src="https://img.icons8.com/ios-glyphs/30/000000/linkedin-2.png"/>](https://www.linkedin.com/in/akshatsurolia)</p> 
+- Akshat Surolia <p>[<img src="https://img.icons8.com/windows/32/000000/github-2.png" display = "inline-block">](https://github.com/AsianZeus) [<img src="https://img.icons8.com/ios-glyphs/30/000000/linkedin-2.png"/>](https://www.linkedin.com/in/akshatsurolia)</p> 
 
 Feel free to ask your queries!! 🙌
 
