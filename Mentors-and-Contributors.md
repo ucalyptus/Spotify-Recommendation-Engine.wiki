@@ -6,6 +6,8 @@
 
 - Akshat Surolia <p>[<img src="https://img.icons8.com/windows/32/000000/github-2.png" display = "inline-block">](https://github.com/AsianZeus) [<img src="https://img.icons8.com/ios-glyphs/30/000000/linkedin-2.png"/>](https://www.linkedin.com/in/akshatsurolia)</p> 
 
+- Saurabh Shahane <p>[<img src="https://img.icons8.com/windows/32/000000/github-2.png" display = "inline-block">](https://github.com/saurabhshahane4) [<img src="https://img.icons8.com/ios-glyphs/30/000000/linkedin-2.png"/>](https://www.linkedin.com/in/saurabh-shahane-498a44103/)</p> 
+
 ## SWoC 2020-21 Contributors <a href="https://swoc.tech/index.html"><img src="https://swoc.tech/img/logo-2.png" width="50" height="25"/></a>
 <table>
 	<tr>
